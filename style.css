@@ -31,10 +31,11 @@ margin: 0;
     padding:0;
 
 }
-#card1 img{
-    height:100%;
-    width:100%;
-    object-fit:contain;
+#card1 img {
+    display: block;
+    height: 150px;
+    width: 150px;
+    object-fit: contain;
 }
 h2{
     font-size:20px;
